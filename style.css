@@ -1297,3 +1297,17 @@ html {
     padding-top: 18px;
   }
 }
+
+
+/* ===== iOS Squircle (непрерывное скругление углов) ===== */
+.product,
+.product-image,
+.review-card,
+.reviews-summary,
+.faq-item,
+.modal,
+.footer,
+.avito-callout,
+.admin-card {
+  corner-shape: squircle;
+}
