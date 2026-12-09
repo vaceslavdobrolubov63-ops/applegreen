@@ -1285,11 +1285,14 @@ html {
     font-size: 26px;
   }
   .avito-hero {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr) !important;
     gap: 16px;
     margin-top: 14px;
   }
+  .avito-gallery,
   .avito-buy-box {
+    min-width: 0;
+    width: 100%;
     position: static;
   }
   .avito-section {
