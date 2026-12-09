@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "shop", "runtimeExecutable": "C:\\Program Files\\nodejs\\node.exe", "runtimeArgs": ["server.js"], "port": 3000 }
+  ]
+}

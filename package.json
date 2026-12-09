@@ -1,0 +1,1 @@
+{"name":"apple-green","version":"1.0.0","private":true,"type":"module","engines":{"node":">=22.13"},"scripts":{"dev":"vite","build":"vite build","server":"node server.js","start":"vite build && node server.js","reset-password":"node server.js --reset-password"},"dependencies":{"react":"^19.0.0","react-dom":"^19.0.0","lucide-react":"^0.468.0"},"devDependencies":{"vite":"^7.0.0"}}
